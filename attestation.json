@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.themegivre",
+  "repo": "NDesumeur/neodex-plugin-theme-givre",
+  "version": "1.0.0",
+  "sha256": "930da6375c49c6dd84dab6b19abbd71689f327ac9322144f3ab1e8bfbcb1f789",
+  "approvedAt": "2026-11-22T19:05:25.616Z",
+  "neobase": ">=4.1.0",
+  "signature": "n/k7139Tw8UNboz3eyJy1cOQhmjY+GomcSRQtdPPiIm6S8oOIA47cC4rsbfthHwf4ShSaY1BklFHSg5phoG5Cw=="
+}
