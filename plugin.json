@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themegivre",
+  "name": "Thème Givre",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Tout est gelé : panneaux de glace flous, givre dans les coins, éclats de neige. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "givre",
+      "name": "Givre",
+      "style": "givre",
+      "hue": 200,
+      "sat": 45,
+      "accent": "#bdf2ff",
+      "light": "#ffffff",
+      "third": "#7fb8ff",
+      "lift": 2.4,
+      "about": "Tout est gelé : panneaux de glace flous, givre dans les coins, éclats de neige."
+    }
+  ]
+}
