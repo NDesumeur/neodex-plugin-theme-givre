@@ -1,7 +1,7 @@
 {
   "id": "neodex.themegivre",
   "name": "Thème Givre",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#ffffff",
       "third": "#7fb8ff",
       "lift": 2.4,
-      "about": "Tout est gelé : panneaux de glace flous, givre dans les coins, éclats de neige."
+      "about": "Tout est gelé : panneaux de glace flous, givre dans les coins, éclats de neige.",
+      "css": "givre.css",
+      "taskbar": "givre-barre.css"
     }
   ]
 }
