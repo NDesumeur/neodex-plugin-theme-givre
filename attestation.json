@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themegivre",
   "repo": "NDesumeur/neodex-plugin-theme-givre",
-  "version": "1.0.0",
-  "sha256": "930da6375c49c6dd84dab6b19abbd71689f327ac9322144f3ab1e8bfbcb1f789",
-  "approvedAt": "2026-11-22T19:05:25.616Z",
+  "version": "1.1.0",
+  "sha256": "b30f7271bca8c7cb4e60681851c562d8325e9b4edef08e60bbc35123cff61da1",
+  "approvedAt": "2026-12-25T02:28:41.725Z",
   "neobase": ">=4.1.0",
-  "signature": "n/k7139Tw8UNboz3eyJy1cOQhmjY+GomcSRQtdPPiIm6S8oOIA47cC4rsbfthHwf4ShSaY1BklFHSg5phoG5Cw=="
+  "signature": "i5ZpYNfxndC8sL9RtUKXXDdwY++o3WOXTzaYxEZk5ayc7mlFbihH6YpwvFH3lvrgIsqed85hs6n9F5X90T/UCw=="
 }
